@@ -1,0 +1,461 @@
+<!DOCTYPE html>
+<html lang="ru" data-theme="light">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Умный Старт — Онлайн-школа для детей 1-11 классов | Репетиторы и подготовка к ОГЭ/ЕГЭ</title>
+    <meta name="description"
+        content="Онлайн-школа Умный Старт: живые уроки с репетиторами для 1-11 классов. Подготовка к ОГЭ, ЕГЭ, повышение успеваемости. Индивидуальные и групповые занятия. Запишитесь на бесплатный урок!">
+
+    <!-- Применяем сохранённую тему до отрисовки, чтобы не было мигания -->
+    <script>
+        (function () {
+            try {
+                var saved = localStorage.getItem('theme');
+                var prefersDark = window.matchMedia('(prefers-color-scheme: dark)').matches;
+                document.documentElement.setAttribute('data-theme', saved || (prefersDark ? 'dark' : 'light'));
+            } catch (e) { /* ignore */ }
+        })();
+    </script>
+
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;500;600;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+
+    <!-- Header -->
+    <header class="header" id="header">
+        <div class="container header__container">
+            <a href="#" class="logo" id="logo">
+                <span class="logo__icon">🚀</span>
+                <span class="logo__text">Умный Старт</span>
+            </a>
+            <nav class="nav" id="nav">
+                <ul class="nav__list">
+                    <li class="nav__item"><a href="#about" class="nav__link">О школе</a></li>
+                    <li class="nav__item"><a href="#teachers" class="nav__link">Преподаватели</a></li>
+                    <li class="nav__item"><a href="#reviews" class="nav__link">Отзывы</a></li>
+                    <li class="nav__item"><a href="#pricing" class="nav__link">Стоимость</a></li>
+                </ul>
+            </nav>
+            <div class="header__actions">
+                <button class="theme-toggle" id="themeToggle" type="button" aria-label="Переключить тему"
+                    title="Переключить тему">
+                    <span class="theme-toggle__icon" id="themeToggleIcon">🌙</span>
+                </button>
+                <button class="btn btn--primary header__btn" id="headerBtn">Записаться на урок</button>
+                <button class="burger" id="burger" aria-label="Меню" aria-expanded="false">
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                    <span class="burger__line"></span>
+                </button>
+            </div>
+        </div>
+    </header>
+
+    <main>
+        <!-- Hero Section -->
+        <section class="hero" id="hero">
+            <div class="container hero__container">
+                <div class="hero__content">
+                    <h1 class="hero__title">Онлайн-школа для детей <br><span class="text-accent">1–11 классов</span>
+                    </h1>
+                    <p class="hero__subtitle">С живыми уроками и понятным результатом. Индивидуальный подход, лучшие
+                        репетиторы и подготовка к экзаменам без стресса.</p>
+                    <button class="btn btn--primary hero__btn" id="heroBtn">Записаться на бесплатное занятие</button>
+                </div>
+                <div class="hero__image-wrapper">
+                    <img src="./assets/images/hero.png" alt="Две улыбающиеся девушки-преподавателя с ноутбуком"
+                        class="hero__img">
+                </div>
+            </div>
+            <div class="hero__decor"></div>
+        </section>
+
+        <!-- Benefits Section -->
+        <section class="benefits" id="about">
+            <div class="container">
+                <h2 class="section-title">Почему родители <span class="text-accent">выбирают нас</span></h2>
+                <div class="benefits__grid">
+                    <div class="benefits__image">
+                        <img src="./assets/images/students.jpeg" alt="Группа школьников с рюкзаками"
+                            class="benefits__img">
+                    </div>
+                    <div class="benefits__cards">
+                        <div class="benefit-card">
+                            <span class="benefit-card__number">9+</span>
+                            <p class="benefit-card__text">Лет опыта в онлайн-образовании</p>
+                        </div>
+                        <div class="benefit-card">
+                            <span class="benefit-card__number">95%</span>
+                            <p class="benefit-card__text">Квалифицированных репетиторов</p>
+                        </div>
+                        <div class="benefit-card">
+                            <span class="benefit-card__number">80%</span>
+                            <p class="benefit-card__text">Вовлеченность в учебный процесс</p>
+                        </div>
+                        <div class="benefit-card">
+                            <span class="benefit-card__number">24/7</span>
+                            <p class="benefit-card__text">Поддержка куратора и техподдержка</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Target Audience Section -->
+        <section class="audience" id="audience">
+            <div class="container">
+                <h2 class="section-title">Кому <span class="text-accent">подойдёт обучение</span></h2>
+                <div class="audience__grid">
+                    <article class="audience-card audience-card--purple">
+                        <div class="audience-card__icon">📚</div>
+                        <h3 class="audience-card__title">Начальная школа (1-4 класс)</h3>
+                        <p class="audience-card__desc">Помощь в выполнении домашних заданий, восполнение пробелов и
+                            привитие интереса к учебе.</p>
+                    </article>
+                    <article class="audience-card audience-card--pink">
+                        <div class="audience-card__icon">🎒</div>
+                        <h3 class="audience-card__title">Средняя школа (5-8 класс)</h3>
+                        <p class="audience-card__desc">Систематизация знаний, подготовка к контрольным и ВПР, работа над
+                            сложными темами.</p>
+                    </article>
+                    <article class="audience-card audience-card--blue">
+                        <div class="audience-card__icon">💻</div>
+                        <h3 class="audience-card__title">Подготовка к ОГЭ и ЕГЭ</h3>
+                        <p class="audience-card__desc">Интенсивная подготовка к экзаменам с экспертами, разбор всех
+                            типов заданий и пробные тесты.</p>
+                    </article>
+                    <article class="audience-card audience-card--light-pink">
+                        <div class="audience-card__icon">🎓</div>
+                        <h3 class="audience-card__title">Улучшение успеваемости</h3>
+                        <p class="audience-card__desc">Повышение оценок, углубленное изучение предметов и подготовка к
+                            олимпиадам.</p>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Subjects Section -->
+        <section class="subjects" id="subjects">
+            <div class="container">
+                <h2 class="section-title">Мы знаем, <span class="text-accent">как помочь</span> 💡</h2>
+                <div class="subjects__grid">
+                    <div class="subject-card">
+                        <div class="subject-card__header">
+                            <h3 class="subject-card__title">Русский язык</h3>
+                            <img src="./assets/images/math.png" alt="Ученики на уроке" class="subject-card__img">
+                        </div>
+                        <p class="subject-card__desc">Орфография, пунктуация, подготовка к изложению и сочинению.</p>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-card__header">
+                            <h3 class="subject-card__title">Литература</h3>
+                            <img src="./assets/images/math.png" alt="Ученики на уроке" class="subject-card__img">
+                        </div>
+                        <p class="subject-card__desc">Анализ произведений, развитие речи и навыков чтения.</p>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-card__header">
+                            <h3 class="subject-card__title">Математика</h3>
+                            <img src="./assets/images/math.png" alt="Ученики на уроке" class="subject-card__img">
+                        </div>
+                        <p class="subject-card__desc">Алгебра, геометрия, решение задач и логическое мышление.</p>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-card__header">
+                            <h3 class="subject-card__title">История</h3>
+                            <img src="./assets/images/math.png" alt="Ученики на уроке" class="subject-card__img">
+                        </div>
+                        <p class="subject-card__desc">Хронология событий, работа с картами и историческими источниками.
+                        </p>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-card__header">
+                            <h3 class="subject-card__title">Обществознание</h3>
+                            <img src="./assets/images/math.png" alt="Ученики на уроке" class="subject-card__img">
+                        </div>
+                        <p class="subject-card__desc">Право, экономика, социология и подготовка к экзаменам.</p>
+                    </div>
+                    <div class="subject-card">
+                        <div class="subject-card__header">
+                            <h3 class="subject-card__title">Английский язык</h3>
+                            <img src="./assets/images/math.png" alt="Ученики на уроке" class="subject-card__img">
+                        </div>
+                        <p class="subject-card__desc">Грамматика, разговорная речь и подготовка к международным тестам.
+                        </p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Process Section -->
+        <section class="process" id="process">
+            <div class="container process__container">
+                <div class="process__content">
+                    <h2 class="section-title">Простой и понятный <br><span class="text-accent">процесс обучения</span>
+                    </h2>
+                    <p class="process__subtitle">— без хаоса и лишней нагрузки</p>
+                    <ul class="process__steps">
+                        <li class="process-step">
+                            <span class="process-step__num">01</span>
+                            <div class="process-step__info">
+                                <h4 class="process-step__title">Бесплатный урок-знакомство</h4>
+                                <p class="process-step__desc">За 30 минут педагог знакомится с ребенком, определяет
+                                    уровень знаний и составляет рекомендации.</p>
+                            </div>
+                        </li>
+                        <li class="process-step">
+                            <span class="process-step__num">02</span>
+                            <div class="process-step__info">
+                                <h4 class="process-step__title">Индивидуальный план</h4>
+                                <p class="process-step__desc">Мы определяем цели занятий, формат и оптимальный темп
+                                    обучения.</p>
+                            </div>
+                        </li>
+                        <li class="process-step">
+                            <span class="process-step__num">03</span>
+                            <div class="process-step__info">
+                                <h4 class="process-step__title">Регулярные онлайн-уроки</h4>
+                                <p class="process-step__desc">Занятия проходят в реальном времени — без записей и
+                                    видеокурсов.</p>
+                            </div>
+                        </li>
+                        <li class="process-step">
+                            <span class="process-step__num">04</span>
+                            <div class="process-step__info">
+                                <h4 class="process-step__title">Проверка домашнего задания</h4>
+                                <p class="process-step__desc">Домашние задания проверяет куратор заранее, чтобы на уроке
+                                    уделить максимум времени практике.</p>
+                            </div>
+                        </li>
+                        <li class="process-step">
+                            <span class="process-step__num">05</span>
+                            <div class="process-step__info">
+                                <h4 class="process-step__title">Контроль прогресса</h4>
+                                <p class="process-step__desc">Раз в квартал проводится дополнительный бесплатный урок
+                                    для среза знаний.</p>
+                            </div>
+                        </li>
+                    </ul>
+                    <button class="btn btn--primary process__btn" id="processBtn">Записаться на бесплатный урок</button>
+                </div>
+                <div class="process__image">
+                    <img src="./assets/images/teacher.png" alt="Девушка-преподаватель с ноутбуком" class="process__img">
+                </div>
+            </div>
+        </section>
+
+        <!-- Formats Section -->
+        <section class="formats" id="formats">
+            <div class="container">
+                <h2 class="section-title">Подбери удобный <span class="text-accent">формат занятий</span></h2>
+                <div class="formats__grid">
+                    <div class="formats__visual">
+                        <div class="format-icon format-icon--laptop">💻</div>
+                        <div class="format-icon format-icon--book">📖</div>
+                        <div class="format-icon format-icon--like">👍</div>
+                        <div class="format-icon format-icon--bolt">⚡</div>
+                        <span class="format-label format-label--1">История</span>
+                        <span class="format-label format-label--2">Английский</span>
+                        <span class="format-label format-label--3">Математика</span>
+                        <span class="format-label format-label--4">Русский язык</span>
+                    </div>
+                    <div class="formats__cards">
+                        <div class="format-card">
+                            <h3 class="format-card__title">Индивидуальные занятия</h3>
+                            <ul class="format-card__list">
+                                <li>Занятия один на один с преподавателем</li>
+                                <li>Программа выстраивается под уровень ребенка</li>
+                                <li>Комфортный формат для детей</li>
+                                <li>Гибкий график с учетом занятости</li>
+                            </ul>
+                        </div>
+                        <div class="format-card">
+                            <h3 class="format-card__title">Групповые занятия</h3>
+                            <ul class="format-card__list">
+                                <li>Занятия в небольших группах до 6 человек</li>
+                                <li>Обмен опытом и здоровый соревновательный дух</li>
+                                <li>Доступная стоимость</li>
+                                <li>Фиксированное расписание</li>
+                            </ul>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Pricing Section -->
+        <section class="pricing" id="pricing">
+            <div class="container">
+                <h2 class="section-title">Стоимость</h2>
+                <div class="pricing__tabs">
+                    <button class="pricing__tab pricing__tab--active">1 предмет</button>
+                </div>
+                <div class="pricing__grid">
+                    <div class="pricing-card">
+                        <h3 class="pricing-card__title">Индивидуальные занятия</h3>
+                        <ul class="pricing-card__features">
+                            <li>Персональный репетитор</li>
+                            <li>Гибкое расписание</li>
+                            <li>Обратная связь с родителями</li>
+                        </ul>
+                        <div class="pricing-card__price">1 200 ₽ <span>/ занятие</span></div>
+                        <button class="btn btn--primary pricing-card__btn">Выбрать</button>
+                    </div>
+                    <div class="pricing-card pricing-card--popular">
+                        <div class="pricing-card__badge">Популярный</div>
+                        <h3 class="pricing-card__title">Групповые занятия</h3>
+                        <ul class="pricing-card__features">
+                            <li>Мини-группы до 6 человек</li>
+                            <li>Фиксированное расписание</li>
+                            <li>Домашние задания с проверкой</li>
+                        </ul>
+                        <div class="pricing-card__price">800 ₽ <span>/ занятие</span></div>
+                        <button class="btn btn--primary pricing-card__btn">Выбрать</button>
+                    </div>
+                    <div class="pricing-card">
+                        <h3 class="pricing-card__title">Выгодный пакет</h3>
+                        <ul class="pricing-card__features">
+                            <li>8 занятий со скидкой 15%</li>
+                            <li>Индивидуальный подход</li>
+                            <li>Приоритетная поддержка</li>
+                        </ul>
+                        <div class="pricing-card__price">8 500 ₽ <span>/ пакет</span></div>
+                        <button class="btn btn--primary pricing-card__btn">Выбрать</button>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- Teachers Section -->
+        <section class="teachers" id="teachers">
+            <div class="container">
+                <h2 class="section-title">Преподаватели, которым <span class="text-accent">можно доверять</span></h2>
+                <div class="teachers__carousel">
+                    <article class="teacher-card">
+                        <img src="https://images.unsplash.com/photo-1544717305-2782549b5136?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                            alt="Преподаватель Полина Александровна" class="teacher-card__img">
+                        <h3 class="teacher-card__name">Полина Александровна</h3>
+                        <p class="teacher-card__desc">Эксперт по математике. Стаж 8 лет. Готовит к ОГЭ и ЕГЭ на 90+
+                            баллов.</p>
+                        <button class="btn btn--outline teacher-card__btn">Подробнее</button>
+                    </article>
+                    <article class="teacher-card">
+                        <img src="https://images.unsplash.com/photo-1580894732444-8ecded7900cd?ixlib=rb-4.0.3&auto=format&fit=crop&w=300&q=80"
+                            alt="Преподаватель Кристина Николаевна" class="teacher-card__img">
+                        <h3 class="teacher-card__name">Кристина Николаевна</h3>
+                        <p class="teacher-card__desc">Учитель русского языка и литературы. Помогает полюбить чтение и
+                            писать сочинения.</p>
+                        <button class="btn btn--outline teacher-card__btn">Подробнее</button>
+                    </article>
+                </div>
+            </div>
+        </section>
+
+        <!-- Reviews Section -->
+        <section class="reviews" id="reviews">
+            <div class="container">
+                <h2 class="section-title">Школа, где доверие <span class="text-accent">и результат рядом</span></h2>
+                <div class="reviews__carousel">
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <img src="https://images.unsplash.com/photo-1438761681033-6461ffad8d80?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                alt="Анастасия" class="review-card__avatar">
+                            <div>
+                                <h4 class="review-card__name">Анастасия</h4>
+                                <span class="review-card__badge">РЕБЕНОК</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">Очень нравится заниматься! Учитель объясняет понятно, а домашка
+                            интересная. Мама говорит, что я стал лучше понимать математику.</p>
+                    </div>
+                    <div class="review-card">
+                        <div class="review-card__header">
+                            <img src="https://images.unsplash.com/photo-1472099645785-5658abf4ff4e?ixlib=rb-4.0.3&auto=format&fit=crop&w=100&q=80"
+                                alt="Алексей" class="review-card__avatar">
+                            <div>
+                                <h4 class="review-card__name">Алексей</h4>
+                                <span class="review-card__badge review-card__badge--parent">РОДИТЕЛЬ</span>
+                            </div>
+                        </div>
+                        <p class="review-card__text">Замечательная школа! Ребенок занимается с удовольствием, оценки в
+                            школе улучшились. Отдельное спасибо за гибкий график и поддержку куратора.</p>
+                    </div>
+                </div>
+            </div>
+        </section>
+
+        <!-- CTA Form Section -->
+        <section class="cta" id="cta">
+            <div class="container cta__container">
+                <div class="cta__content">
+                    <h2 class="section-title">Запишитесь на <span class="text-accent">бесплатное занятие</span></h2>
+                    <p class="cta__subtitle">и получите план обучения</p>
+                    <form class="cta__form" id="ctaForm" novalidate>
+                        <input type="text" class="cta__input" name="name" placeholder="Ваше имя" required>
+                        <input type="tel" class="cta__input" name="phone" placeholder="Телефон" required>
+                        <input type="text" class="cta__input" name="grade" placeholder="Класс и предмет" required>
+                        <button type="submit" class="btn btn--primary cta__btn">Записаться на бесплатный урок</button>
+                    </form>
+                </div>
+                <div class="cta__image">
+                    <img src="./assets/images/kids.png" alt="Мальчик за ноутбуком и девочка с тетрадью"
+                        class="cta__img">
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="footer" id="footer">
+        <div class="container footer__container">
+            <div class="footer__brand">
+                <a href="#" class="logo">
+                    <span class="logo__icon">🚀</span>
+                    <span class="logo__text">Умный Старт</span>
+                </a>
+                <p class="footer__copyright">© 2026 Онлайн-школа Умный Старт. Все права защищены.</p>
+            </div>
+            <div class="footer__links">
+                <div class="footer__col">
+                    <h4 class="footer__title">Обучение</h4>
+                    <ul>
+                        <li><a href="#teachers">Преподаватели</a></li>
+                        <li><a href="#subjects">Направления</a></li>
+                        <li><a href="#pricing">Стоимость</a></li>
+                    </ul>
+                </div>
+                <div class="footer__col">
+                    <h4 class="footer__title">Контакты</h4>
+                    <ul>
+                        <li><a href="tel:+79990000000">+7 (999) 000-00-00</a></li>
+                        <li><a href="mailto:info@smartstart.ru">info@smartstart.ru</a></li>
+                    </ul>
+                    <div class="footer__socials">
+                        <a href="#" class="footer__social" aria-label="VK">VK</a>
+                        <a href="#" class="footer__social" aria-label="Telegram">TG</a>
+                    </div>
+                </div>
+            </div>
+            <div class="footer__legal">
+                <p>ИП Иванов И.И. ОГРНИП 123456789012345</p>
+                <a href="#">Политика конфиденциальности</a>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Кнопка "Наверх" -->
+    <button class="to-top" id="toTop" type="button" aria-label="Наверх" title="Наверх">
+        <span aria-hidden="true">↑</span>
+    </button>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
